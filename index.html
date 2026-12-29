@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>万极工作台 · 37 款独立工具</title>
+<style>
+:root{font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#0b213e;background:#f3f7fc}
+*{box-sizing:border-box}body,p,h1,h2,h3{margin:0}
+header{background:linear-gradient(105deg,#071733,#0b377c);color:white;position:relative;isolation:isolate;overflow:hidden}
+header:after{content:"";position:absolute;z-index:-1;inset:0 -100px 0 57%;background:linear-gradient(115deg,transparent 17%,#418dfa42 17%,#285ebb16 45%,#2966bf7a 45%,#1d54d428 62%,#71afff2e 62%,#20578f00)}
+.wrap{width:min(90vw,1150px);margin:auto}
+header .wrap{display:flex;gap:28px;justify-content:space-between;align-items:end;flex-wrap:wrap;padding:50px 0}
+.brand{display:flex;align-items:center;font-weight:700;font-size:13px;letter-spacing:.14em;gap:13px;margin-bottom:20px}
+h1{font-size:clamp(37px,5vw,62px);letter-spacing:-.05em;line-height:1.1}
+header p{margin-top:15px;color:#d0e2ff}
+nav,.line{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+nav{padding:26px 0 12px}
+input,button{font:inherit;max-width:100%;color:inherit}
+input{border:1px solid #c1d8ff55;padding:14px 20px;border-radius:8px;background:white;color:#152d51;min-width:min(325px,88vw)}
+button{border:0;background:#e4ebf7;padding:8px 18px;border-radius:6px;cursor:pointer;font-size:15px}
+button[aria-pressed=true],button:hover{background:#1654ce;color:white}
+#count{margin-left:auto;color:#445f82}
+section{margin:28px 0 50px}
+h2{display:flex;align-items:center;gap:14px;letter-spacing:-.03em;margin-bottom:16px}
+h2:before{content:"";width:4px;height:22px;background:#195dd1;border-radius:4px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+a,a:visited{display:block;color:inherit;text-decoration:none}
+.grid a{background:white;border:1px solid #dee7f4;border-radius:11px;padding:25px;box-shadow:0 7px 16px #07264704}
+.grid a:hover{border-color:#719fe2;box-shadow:0 8px 24px #153a7812}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #74c2ff;outline-offset:2px}
+.line{justify-content:space-between;margin-bottom:14px}
+.line span{font-size:14px;color:#1854ae;font-weight:650}
+.line b{font-size:20px}
+h3{font-size:21px;line-height:1.2}
+.grid p{margin-top:12px;font-size:15px;color:#516884}
+footer.wrap{border-top:1px solid #d6dfef;padding:25px 0 45px;font-size:14px;color:#436080}
+[hidden]{display:none!important}
+#empty{margin:40px 0}
+@media(max-width:680px){header .wrap{padding:32px 0;gap:20px}input{width:100%}nav{gap:7px}button{font-size:14px;padding:8px 12px}.grid{gap:10px}.grid a{padding:20px}#count{font-size:13px}.line{margin-bottom:6px}}
+</style></head><body>
+<header><div class="wrap"><div>
+<div class="brand"><svg width="30" height="26" viewBox="0 0 32 28" aria-hidden="true"><path fill="#ffb740" d="M0 2h9l7 13-5 9z"/><path fill="#ff822b" d="M22 2h10L19 26h-8z"/><path fill="#ffdba2" d="M12 2h7l-3.5 7z"/></svg>VANTAGE</div>
+<h1>万极工作台</h1><p>37 款独立工具，在本机浏览器里直接使用。</p></div>
+<input type="search" id="search" aria-label="搜索用途" placeholder="找工具，如复盘、稿件、回款"></div></header>
+<main class="wrap">
+<nav aria-label="按用途筛选"><button type="button" aria-pressed="true">全部</button><button type="button" aria-pressed="false">日常办公</button><button type="button" aria-pressed="false">内容创作</button><button type="button" aria-pressed="false">制作与发布</button><button type="button" aria-pressed="false">客户与交付</button><button type="button" aria-pressed="false">资料与素材</button><span id="count" role="status"></span></nav><p id="empty" hidden>没有找到对应工具。<button type="button">清除筛选</button></p>
+<section><h2>日常办公</h2><div class="grid">
+<a href="tools/advisor/index.html" target="_blank" rel="noopener"><div class="line"><span>01　/　日常办公</span><b aria-hidden="true">↗</b></div><h3>经营试算</h3><p>试算不同增资条件下的持股比例和投后估值。</p></a>
+<a href="tools/helper/index.html" target="_blank" rel="noopener"><div class="line"><span>02　/　日常办公</span><b aria-hidden="true">↗</b></div><h3>万极助手</h3><p>从会议记录提取行动项、人员与日期。</p></a>
+<a href="tools/tasks/index.html" target="_blank" rel="noopener"><div class="line"><span>03　/　日常办公</span><b aria-hidden="true">↗</b></div><h3>今日事务</h3><p>给任务定日期和优先级，按进度逐项完成。</p></a>
+<a href="tools/expenses/index.html" target="_blank" rel="noopener"><div class="line"><span>04　/　日常办公</span><b aria-hidden="true">↗</b></div><h3>票据整理</h3><p>检查票号重复和缺失，按类别汇总报销金额。</p></a>
+<a href="tools/contract/index.html" target="_blank" rel="noopener"><div class="line"><span>05　/　日常办公</span><b aria-hidden="true">↗</b></div><h3>合同条款对照</h3><p>从合同中定位交付、付款和验收等条款。</p></a>
+</div></section>
+<section><h2>内容创作</h2><div class="grid">
+<a href="tools/compare/index.html" target="_blank" rel="noopener"><div class="line"><span>06　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>稿件版本对照</h3><p>逐段比对两稿，高亮新增、删减与改写。</p></a>
+<a href="tools/choose/index.html" target="_blank" rel="noopener"><div class="line"><span>07　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>选题优先级</h3><p>按需求、素材和制作成本给备选题打分。</p></a>
+<a href="tools/spoken/index.html" target="_blank" rel="noopener"><div class="line"><span>08　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>口播精修</h3><p>收起口头重复，划分停顿，估算朗读时长。</p></a>
+<a href="tools/writing/index.html" target="_blank" rel="noopener"><div class="line"><span>09　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>创作工作台</h3><p>从开场、案例写到结论，保存不同版本。</p></a>
+<a href="tools/collect/index.html" target="_blank" rel="noopener"><div class="line"><span>10　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>选题发现</h3><p>把素材标题按关键词聚类，找出高频话题。</p></a>
+<a href="tools/manage/index.html" target="_blank" rel="noopener"><div class="line"><span>11　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>采集管理</h3><p>批量整理来源链接，去重并标记采集进度。</p></a>
+<a href="tools/manuscript/index.html" target="_blank" rel="noopener"><div class="line"><span>12　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>原稿检查</h3><p>圈出过长句子、重复段落和未替换的占位符。</p></a>
+<a href="tools/learn/index.html" target="_blank" rel="noopener"><div class="line"><span>13　/　内容创作</span><b aria-hidden="true">↗</b></div><h3>改稿经验库</h3><p>记录每一处修改、原因和采用结果。</p></a>
+</div></section>
+<section><h2>制作与发布</h2><div class="grid">
+<a href="tools/review/index.html" target="_blank" rel="noopener"><div class="line"><span>14　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>发布复盘</h3><p>对比同一观察期的播放、互动和转粉表现。</p></a>
+<a href="tools/wechat/index.html" target="_blank" rel="noopener"><div class="line"><span>15　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>公众号排版</h3><p>把文稿排成图文，复制带样式的正文。</p></a>
+<a href="tools/make/index.html" target="_blank" rel="noopener"><div class="line"><span>16　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>视频与素材</h3><p>给镜头绑定本地素材，编排时长并导出分镜。</p></a>
+<a href="tools/shelf/index.html" target="_blank" rel="noopener"><div class="line"><span>17　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>成片预览</h3><p>播放本地成片，按时间码标记修改意见。</p></a>
+<a href="tools/edit-queue/index.html" target="_blank" rel="noopener"><div class="line"><span>18　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>制作进度</h3><p>让选题在写稿、拍摄、剪辑和交付之间流转。</p></a>
+<a href="tools/jobs/index.html" target="_blank" rel="noopener"><div class="line"><span>19　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>后台任务记录</h3><p>按任务日志归类失败原因，生成重试清单。</p></a>
+<a href="tools/history/index.html" target="_blank" rel="noopener"><div class="line"><span>20　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>作品表现</h3><p>按时间和账号追踪播放与阅读变化。</p></a>
+<a href="tools/breeze/index.html" target="_blank" rel="noopener"><div class="line"><span>21　/　制作与发布</span><b aria-hidden="true">↗</b></div><h3>配音试听</h3><p>选择浏览器音色，调节语速并分段试听。</p></a>
+</div></section>
+<section><h2>客户与交付</h2><div class="grid">
+<a href="tools/geo-penetration/index.html" target="_blank" rel="noopener"><div class="line"><span>22　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>品牌渗透率</h3><p>把各模型的回答按问题分组，统计品牌提及率。</p></a>
+<a href="tools/outlook/index.html" target="_blank" rel="noopener"><div class="line"><span>23　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>未来七天</h3><p>把交付节点排进一周日历，单列逾期事项。</p></a>
+<a href="tools/finance/index.html" target="_blank" rel="noopener"><div class="line"><span>24　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>收支台账</h3><p>按月份、科目汇总流水，检查收支平衡。</p></a>
+<a href="tools/payments/index.html" target="_blank" rel="noopener"><div class="line"><span>25　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>应收回款</h3><p>根据已收和到期日列出逾期与本周应收。</p></a>
+<a href="tools/client-care/index.html" target="_blank" rel="noopener"><div class="line"><span>26　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>客户群服务</h3><p>整理客户问题、服务人、答复与下次跟进。</p></a>
+<a href="tools/client-ledger/index.html" target="_blank" rel="noopener"><div class="line"><span>27　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>合同与回款</h3><p>按合同归集分笔回款，核算未收余额。</p></a>
+<a href="tools/client-delivery/index.html" target="_blank" rel="noopener"><div class="line"><span>28　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>内容交付</h3><p>把稿件版本、验收状态和修改意见对上项目。</p></a>
+<a href="tools/radar/index.html" target="_blank" rel="noopener"><div class="line"><span>29　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>商机雷达</h3><p>按关键词和截止时间筛出值得跟进的线索。</p></a>
+<a href="tools/policy/index.html" target="_blank" rel="noopener"><div class="line"><span>30　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>政策监控</h3><p>跟踪通知、申报期限和材料准备进度。</p></a>
+<a href="tools/geo/index.html" target="_blank" rel="noopener"><div class="line"><span>31　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>客户经营</h3><p>把客户阶段、需求与下一步跟进放在一起。</p></a>
+<a href="tools/geo-feedback/index.html" target="_blank" rel="noopener"><div class="line"><span>32　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>客户反馈</h3><p>把反馈按紧急程度和处理状态归档。</p></a>
+<a href="tools/geo-diagnosis/index.html" target="_blank" rel="noopener"><div class="line"><span>33　/　客户与交付</span><b aria-hidden="true">↗</b></div><h3>品牌内容诊断</h3><p>检查品牌、产品、客户问题与来源证据是否齐全。</p></a>
+</div></section>
+<section><h2>资料与素材</h2><div class="grid">
+<a href="tools/map/index.html" target="_blank" rel="noopener"><div class="line"><span>34　/　资料与素材</span><b aria-hidden="true">↗</b></div><h3>文件地图</h3><p>按目录、类型和大小定位本机文件。</p></a>
+<a href="tools/knowledge/index.html" target="_blank" rel="noopener"><div class="line"><span>35　/　资料与素材</span><b aria-hidden="true">↗</b></div><h3>企业知识检索</h3><p>在本机资料里找相关段落，显示文件和原文行号。</p></a>
+<a href="tools/ppt/index.html" target="_blank" rel="noopener"><div class="line"><span>36　/　资料与素材</span><b aria-hidden="true">↗</b></div><h3>演示文稿检索</h3><p>按文件名和幻灯片正文检索，定位到具体页。</p></a>
+<a href="tools/inbox/index.html" target="_blank" rel="noopener"><div class="line"><span>37　/　资料与素材</span><b aria-hidden="true">↗</b></div><h3>素材投放</h3><p>为本机图片和视频生成可筛选的缩略图目录。</p></a>
+</div></section>
+</main><footer class="wrap">初次打开会显示示例。使用个人资料前请清空示例，关闭页面前请导出需要的结果。</footer>
+<script>
+'use strict';
+const search=document.querySelector('input'),nav=Array.from(document.querySelectorAll('nav button'));
+let which=0;
+function render(){
+ const keys=search.value.toLowerCase().trim().split(/\s+/);let count=0;
+ nav.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===which)));
+ document.querySelectorAll('section').forEach((s,i)=>{
+  let show=false;
+  s.querySelectorAll('a').forEach(a=>{
+   const text=a.textContent.toLowerCase();a.hidden=!((!which||i+1===which)&&keys.every(k=>text.includes(k)));
+   if(!a.hidden){count++;show=true}
+  });
+  s.hidden=!show
+ });
+ document.querySelector('#count').textContent=count+' / 37 款';
+ document.querySelector('#empty').hidden=!!count
+}
+nav.forEach((b,i)=>b.onclick=()=>{which=i;render()});
+document.querySelector('#empty button').onclick=()=>{search.value='';which=0;render();search.focus()};
+search.oninput=render;render()
+</script></body></html>
